@@ -24,5 +24,9 @@
             <div class="angka">{{ $stats['transaksi_hari_ini'] }}</div>
             <div class="label">Transaksi Hari Ini</div>
         </div>
+                <div class="stat-card">
+            <div class="angka">Rp {{ number_format($stats['omzet_hari_ini'], 0, ',', '.') }}</div>
+            <div class="label">Omzet Hari Ini</div>
+        </div>
     </div>
 @endsection
